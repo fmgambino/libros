@@ -10,15 +10,15 @@ Se corrigió el cálculo de la comisión de MercadoPago en:
 Antes el sistema calculaba el 15% solo sobre el libro:
 
 ```text
-$18.000 x 15% = $2.700
+$21.000 x 15% = $2.700
 Total anterior: $32.700
 ```
 
 Ahora calcula el 15% sobre el subtotal completo:
 
 ```text
-Libro: $18.000
-Envío: $12.000
+Libro: $21.000
+Envío: $15.000
 Subtotal: $30.000
 Comisión MercadoPago 15%: $4.500
 Total correcto: $34.500

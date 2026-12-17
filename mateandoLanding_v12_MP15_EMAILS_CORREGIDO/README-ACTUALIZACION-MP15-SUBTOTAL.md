@@ -19,7 +19,7 @@ Ahora calcula el 15% sobre el subtotal completo:
 ```text
 Libro: $21.000
 Envío: $15.000
-Subtotal: $30.000
+Subtotal: $36.000
 Comisión MercadoPago 15%: $4.500
 Total correcto: $34.500
 ```

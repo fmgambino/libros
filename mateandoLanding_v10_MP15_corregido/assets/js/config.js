@@ -5,8 +5,8 @@ const STORE_CONFIG = {
 
   BOOK_IMAGE_URL: "https://tintalibre.com.ar/_admin/html/upload/libros/Mateando%20entre%20almas%20-%20Tapa%2004-12-25_02.%20Tapa.jpg",
 
-  BOOK_PRICE: 18000,
-  SHIPPING_PRICE: 12000,
+  BOOK_PRICE: 21000,
+  SHIPPING_PRICE: 15000,
   MERCADOPAGO_PERCENT: 15,
 
   SELLER_EMAIL: "fernando.m.gambino@gmail.com",
